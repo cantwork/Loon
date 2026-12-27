@@ -1,0 +1,8 @@
+# Douyin / TikTok shared domains
+# Shared ByteDance domains are deliberately routed DIRECT to protect Douyin.
+# Source/reference: blackmatrix7/ios_rule_script DouYin and TikTok rules,
+# plus issue #206 documenting snssdk.com usage by both Douyin and TikTok.
+DOMAIN-SUFFIX,snssdk.com,DIRECT
+DOMAIN-SUFFIX,isnssdk.com,DIRECT
+DOMAIN-SUFFIX,pstatp.com,DIRECT
+DOMAIN-SUFFIX,ipstatp.com,DIRECT
