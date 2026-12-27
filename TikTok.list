@@ -1,17 +1,31 @@
-# TikTok core domains
-# Keep this list conservative: shared ByteDance domains are handled by Douyin.list
-# and routed DIRECT so TikTok rules cannot proxy Douyin traffic.
+# TikTok rules for Loon
+# TikTok-specific domains, keyword matches and app User-Agent.
+# Shared ByteDance domains are intentionally excluded and handled by Douyin.list.
+# CapCut, Trae and MarsCode domains are excluded.
+
+DOMAIN,lf16-effectcdn.byteeffecttos-g.com,PROXY
+DOMAIN,lf16-pkgcdn.pitaya-clientai.com,PROXY
 DOMAIN,p16-tiktokcdn-com.akamaized.net,PROXY
-DOMAIN-SUFFIX,tiktok.com,PROXY
-DOMAIN-SUFFIX,tiktokv.com,PROXY
-DOMAIN-SUFFIX,tiktokv.us,PROXY
-DOMAIN-SUFFIX,tiktokcdn.com,PROXY
-DOMAIN-SUFFIX,tiktokcdn-us.com,PROXY
-DOMAIN-SUFFIX,tik-tokapi.com,PROXY
+
+DOMAIN-SUFFIX,bytedapm.com,PROXY
+DOMAIN-SUFFIX,bytegecko-i18n.com,PROXY
+DOMAIN-SUFFIX,byteintlapi.com,PROXY
 DOMAIN-SUFFIX,byteoversea.com,PROXY
 DOMAIN-SUFFIX,ibytedtos.com,PROXY
-DOMAIN-SUFFIX,musical.ly,PROXY
 DOMAIN-SUFFIX,muscdn.com,PROXY
+DOMAIN-SUFFIX,musical.ly,PROXY
+DOMAIN-SUFFIX,tik-tokapi.com,PROXY
+DOMAIN-SUFFIX,tiktok.com,PROXY
+DOMAIN-SUFFIX,tiktokcdn-us.com,PROXY
+DOMAIN-SUFFIX,tiktokcdn.com,PROXY
 DOMAIN-SUFFIX,tiktokd.net,PROXY
 DOMAIN-SUFFIX,tiktokd.org,PROXY
+DOMAIN-SUFFIX,tiktokmusic.app,PROXY
+DOMAIN-SUFFIX,tiktokv.com,PROXY
+DOMAIN-SUFFIX,tiktokv.us,PROXY
 DOMAIN-SUFFIX,ttwebview.com,PROXY
+
+DOMAIN-KEYWORD,musical.ly,PROXY
+DOMAIN-KEYWORD,tiktok,PROXY
+
+USER-AGENT,TikTok*,PROXY
