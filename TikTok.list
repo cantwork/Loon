@@ -1,7 +1,7 @@
 # TikTok core domains
 # Keep this list conservative: shared ByteDance domains are handled by Douyin.list
 # and routed DIRECT so TikTok rules cannot proxy Douyin traffic.
-DOMAIN, p16-tiktokcdn-com.akamaized.net, PROXY
+DOMAIN,p16-tiktokcdn-com.akamaized.net,PROXY
 DOMAIN-SUFFIX,tiktok.com,PROXY
 DOMAIN-SUFFIX,tiktokv.com,PROXY
 DOMAIN-SUFFIX,tiktokv.us,PROXY
